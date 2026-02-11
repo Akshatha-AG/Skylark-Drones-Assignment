@@ -1,0 +1,17 @@
+Decision Log
+
+Key Assumptions:
+- Business questions would relate to deals, work orders, and sectors.
+- Data may contain missing values.
+
+Tradeoffs:
+- Used terminal interface instead of full web UI due to time constraints.
+- Used keyword-based query handling for faster implementation.
+
+What I Would Improve:
+- Add natural language understanding
+- Add web dashboard and charts
+- Add trend analysis
+
+Leadership Updates:
+- Implemented a summary command that provides executive-level insights on deals and work orders.
